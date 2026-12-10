@@ -24,6 +24,7 @@ jobs:
           SHOW_TOTAL: true
           SHOW_MASKED_TIME: false
           SHOW_PROJECTS: "False"
+          SHOW_AI_CODING: "False"
           STOP_AT_OTHER: true
           IGNORED_LANGUAGES: YAML JSON TOML
           COMMIT_MESSAGE: Updated waka-readme graph with new metrics
