@@ -136,21 +136,21 @@
 # 📊 My WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-884%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-977%20hrs%2025%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-139%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2046%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-18-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 230 Contributions in the Year 2026
+> 🏆 232 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 69 Public Repositories 
+> 📜 71 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
@@ -181,40 +181,19 @@ Sunday                   2533 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Markdown                 5 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   28.56 % 
-HTML                     4 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   21.94 % 
-Text                     3 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-Other                    2 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-Python                   2 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
+Text                     29 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 40 mins      ██████████████████░░░░░░░   73.41 % 
-Sublime Text             4 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   26.59 % 
+Sublime Text             29 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  18 hrs 38 mins      █████████████████████████   100.00 % 
+Windows                  29 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 28 mins (88.4%)
-
-✍️ 7,551 lines written by AI, 130 lines written by hand (98.31% AI-written)
-
-🔤 9,902,184 Input Tokens, 1,460,873 Output Tokens
-
-💵 $118.24 Estimated AI Cost This Week
-
-🧠 26 AI Sessions, 257 AI Prompts
-
-Opus                     7,888 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 98.31% of written lines came from AI
-📚 Verbose Prompter — average 2,266 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 1.99% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -234,7 +213,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dhlananhh/dhlananhh/main/assets/bar_graph.png)
 
 
- Last Updated on 31/10/2026 21:52:27 UTC
+ Last Updated on 10/12/2026 12:16:54 UTC
 <!--END_SECTION:waka-->
 
 ---
