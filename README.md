@@ -181,13 +181,15 @@ Sunday                   2533 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Text                     1 hr 10 mins        █████████████████████████   100.00 % 
+Text                     1 hr 10 mins        ███████████████████░░░░░░   74.80 % 
+Other                    23 mins             ██████░░░░░░░░░░░░░░░░░░░   25.20 % 
 
 🔥 Editors: 
-Sublime Text             1 hr 10 mins        █████████████████████████   100.00 % 
+Sublime Text             1 hr 10 mins        ███████████████████░░░░░░   74.80 % 
+Claude Code              23 mins             ██████░░░░░░░░░░░░░░░░░░░   25.20 % 
 
 💻 Operating System: 
-Windows                  1 hr 10 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 34 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -207,7 +209,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dhlananhh/dhlananhh/main/assets/bar_graph.png)
 
 
- Last Updated on 12/12/2026 09:53:38 UTC
+ Last Updated on 13/12/2026 07:43:26 UTC
 <!--END_SECTION:waka-->
 
 ---
