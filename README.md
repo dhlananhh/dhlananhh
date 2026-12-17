@@ -136,7 +136,7 @@
 # 📊 My WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-978%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-978%20hrs%2055%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2057%20mins-blue?style=flat)
 
@@ -146,30 +146,30 @@
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 234 Contributions in the Year 2026
+> 🏆 242 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 71 Public Repositories 
+> 📜 72 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2439 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
-🌆 Daytime                7829 commits        █████████░░░░░░░░░░░░░░░░   36.11 % 
-🌃 Evening                7363 commits        ████████░░░░░░░░░░░░░░░░░   33.96 % 
+🌞 Morning                2440 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
+🌆 Daytime                7829 commits        █████████░░░░░░░░░░░░░░░░   36.10 % 
+🌃 Evening                7369 commits        ████████░░░░░░░░░░░░░░░░░   33.98 % 
 🌙 Night                  4048 commits        █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   3433 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-Tuesday                  4344 commits        █████░░░░░░░░░░░░░░░░░░░░   20.04 % 
-Wednesday                2562 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-Thursday                 3055 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-Friday                   3718 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+Monday                   3433 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
+Tuesday                  4344 commits        █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+Wednesday                2562 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+Thursday                 3062 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
+Friday                   3718 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
 Saturday                 2034 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
 Sunday                   2533 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
 ```
@@ -181,25 +181,25 @@ Sunday                   2533 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Text                     1 hr 9 mins         █████████████████░░░░░░░░   67.46 % 
-Other                    33 mins             ████████░░░░░░░░░░░░░░░░░   32.54 % 
+Text                     1 hr 30 mins        ███████████████████████░░   90.29 % 
+Other                    9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
 
 🔥 Editors: 
-Sublime Text             1 hr 9 mins         █████████████████░░░░░░░░   67.46 % 
-Claude Code              33 mins             ████████░░░░░░░░░░░░░░░░░   32.54 % 
+Sublime Text             1 hr 30 mins        ███████████████████████░░   90.29 % 
+Claude Code              9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
 
 💻 Operating System: 
-Windows                  1 hr 43 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 40 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               26 repos            ██████████░░░░░░░░░░░░░░░   40.00 % 
-Java                     14 repos            █████░░░░░░░░░░░░░░░░░░░░   21.54 % 
-TypeScript               10 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-Python                   7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
-PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
+JavaScript               26 repos            ██████████░░░░░░░░░░░░░░░   39.39 % 
+Java                     14 repos            █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
+TypeScript               10 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Python                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 ```
 
 
@@ -209,7 +209,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dhlananhh/dhlananhh/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:29:48 UTC
+ Last Updated on 17/12/2026 22:25:49 UTC
 <!--END_SECTION:waka-->
 
 ---
