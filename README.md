@@ -140,13 +140,13 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2057%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-33-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-18-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 242 Contributions in the Year 2026
+> 🏆 246 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -157,10 +157,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2440 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
-🌆 Daytime                7829 commits        █████████░░░░░░░░░░░░░░░░   36.10 % 
-🌃 Evening                7369 commits        ████████░░░░░░░░░░░░░░░░░   33.98 % 
-🌙 Night                  4048 commits        █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+🌞 Morning                2444 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+🌆 Daytime                7829 commits        █████████░░░░░░░░░░░░░░░░   36.09 % 
+🌃 Evening                7369 commits        ████████░░░░░░░░░░░░░░░░░   33.97 % 
+🌙 Night                  4048 commits        █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
@@ -169,7 +169,7 @@ Monday                   3433 commits        ████░░░░░░░�
 Tuesday                  4344 commits        █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
 Wednesday                2562 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
 Thursday                 3062 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Friday                   3718 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
+Friday                   3722 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
 Saturday                 2034 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
 Sunday                   2533 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
 ```
@@ -181,15 +181,15 @@ Sunday                   2533 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Text                     1 hr 30 mins        ███████████████████████░░   90.29 % 
-Other                    9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+Text                     1 hr 10 mins        ██████████████████████░░░   87.88 % 
+Other                    9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
 
 🔥 Editors: 
-Sublime Text             1 hr 30 mins        ███████████████████████░░   90.29 % 
-Claude Code              9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+Sublime Text             1 hr 10 mins        ██████████████████████░░░   87.88 % 
+Claude Code              9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
 
 💻 Operating System: 
-Windows                  1 hr 40 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 20 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -209,7 +209,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dhlananhh/dhlananhh/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 22:25:49 UTC
+ Last Updated on 18/12/2026 22:21:34 UTC
 <!--END_SECTION:waka-->
 
 ---
