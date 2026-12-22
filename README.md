@@ -136,7 +136,7 @@
 # 📊 My WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-980%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-980%20hrs%2021%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2057%20mins-blue?style=flat)
 
@@ -181,15 +181,13 @@ Sunday                   2533 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Text                     1 hr 53 mins        ███████████████████████░░   92.09 % 
-Other                    9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
+Text                     1 hr 47 mins        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Sublime Text             1 hr 53 mins        ███████████████████████░░   92.09 % 
-Claude Code              9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
+Sublime Text             1 hr 47 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 2 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 47 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -209,7 +207,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dhlananhh/dhlananhh/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 00:57:28 UTC
+ Last Updated on 22/12/2026 23:28:46 UTC
 <!--END_SECTION:waka-->
 
 ---
